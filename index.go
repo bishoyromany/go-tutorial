@@ -14,7 +14,7 @@ func main() {
 	multipliedValue := multiply(5, 10)
 	fmt.Printf("Multiplied Value: %d\n", multipliedValue)
 
-	devValue, err := device(10, 2)
+	devValue, err := devide(10, 2)
 	if err != nil {
 		fmt.Printf("Error: %s\n", err.Error())
 	} else {
