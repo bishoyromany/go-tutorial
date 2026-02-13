@@ -9,11 +9,15 @@ func main() {
 
 	const name = "John Doe"
 
-	age := 15
+	printText(name)
 
-	if age < 18 {
-		fmt.Printf("You are age is: %d.\n", age)
+	multipliedValue := multiply(5, 10)
+	fmt.Printf("Multiplied Value: %d\n", multipliedValue)
+
+	devValue, err := device(10, 2)
+	if err != nil {
+		fmt.Printf("Error: %s\n", err.Error())
+	} else {
+		fmt.Printf("Divided Value: %d\n", devValue)
 	}
-
-	fmt.Println("Hello, World!")
 }
